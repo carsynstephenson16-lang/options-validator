@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-16",
+  "capture_receipt_path": "reports/ritual/capture_receipt_2026-12-16.json",
+  "capture_receipt_sha256": "6d69f745a7a2cfa18e0be7d3f78a6a8fc52a246e7f38a7c6607592b28a30f660",
+  "code_sha": "da260d0bb4d13a273f3f7987c5d6dcf6df649ae1",
+  "log_path": "/Users/carsynstephenson/options-validator-ops/.tmp/daily_ritual/2026-12-17_0935.log",
+  "run_at_et": "2026-12-17T09:40:28.355636-05:00",
+  "run_at_utc": "2026-12-17T14:40:28.355636Z",
+  "run_date": "2026-12-17",
+  "schema_version": "daily_ritual/run_status/v1",
+  "status": "OK_STARVED"
+}
