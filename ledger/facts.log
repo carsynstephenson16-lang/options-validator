@@ -20449,3 +20449,16 @@
 2026-12-18T14:09:38.770968+00:00	DATA_PULL_OHLCV 2026-12-18: Yahoo OHLCV refresh CEG rows=1234 path=.cache/underlying_ohlcv/CEG.parquet
 2026-12-18T14:09:39.529320+00:00	DATA_PULL_OHLCV 2026-12-18: Yahoo OHLCV refresh MSFT rows=2504 path=.cache/underlying_ohlcv/MSFT.parquet
 2026-12-18T14:09:40.242965+00:00	DATA_PULL_OHLCV 2026-12-18: Yahoo OHLCV refresh AMZN rows=2504 path=.cache/underlying_ohlcv/AMZN.parquet
+2026-12-21T14:09:21.131183+00:00	DATA_PULL 2026-12-21: Yahoo closes guarded refresh for cached symbols; guard: 25 ok, 0 restored, 0 restore failures, 0 fetch errors. receipt=reports/closes_receipts/2026-12-21/guarded-all-cached.json
+2026-12-21T14:09:24.265889+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh CRWV rows=435 path=.cache/underlying_ohlcv/CRWV.parquet
+2026-12-21T14:09:24.607061+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh TEM rows=631 path=.cache/underlying_ohlcv/TEM.parquet
+2026-12-21T14:09:24.999063+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh PLTR rows=1563 path=.cache/underlying_ohlcv/PLTR.parquet
+2026-12-21T14:09:25.448311+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh NOW rows=2505 path=.cache/underlying_ohlcv/NOW.parquet
+2026-12-21T14:09:25.873345+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh SMCI rows=2505 path=.cache/underlying_ohlcv/SMCI.parquet
+2026-12-21T14:09:26.347199+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh NVDA rows=2505 path=.cache/underlying_ohlcv/NVDA.parquet
+2026-12-21T14:09:26.848272+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh AMD rows=2505 path=.cache/underlying_ohlcv/AMD.parquet
+2026-12-21T14:09:27.350274+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh AVGO rows=2505 path=.cache/underlying_ohlcv/AVGO.parquet
+2026-12-21T14:09:27.824213+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh VST rows=2505 path=.cache/underlying_ohlcv/VST.parquet
+2026-12-21T14:09:28.170553+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh CEG rows=1235 path=.cache/underlying_ohlcv/CEG.parquet
+2026-12-21T14:09:28.674992+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh MSFT rows=2505 path=.cache/underlying_ohlcv/MSFT.parquet
+2026-12-21T14:09:29.136028+00:00	DATA_PULL_OHLCV 2026-12-21: Yahoo OHLCV refresh AMZN rows=2505 path=.cache/underlying_ohlcv/AMZN.parquet
