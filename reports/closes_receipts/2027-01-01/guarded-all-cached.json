@@ -1,0 +1,190 @@
+{
+ "hash_binding": "stored_file_sha256 is the sha256 of the STORED close parquet, read back from disk immediately after that symbol's refresh step. It is NOT a hash of the provider's raw response: the fetcher returns a path and retains no raw bytes.",
+ "producer": "data.recent_topup.refresh_closes_guarded",
+ "provider": "data.underlying_closes.fetch_underlying_eod_yahoo",
+ "requested_symbols": [
+  "AMAT",
+  "AMD",
+  "AMZN",
+  "AVGO",
+  "BE",
+  "CEG",
+  "CLSK",
+  "CRWD",
+  "CRWV",
+  "ET",
+  "HIMS",
+  "IREN",
+  "MSFT",
+  "NBIS",
+  "NOW",
+  "NVDA",
+  "PLTR",
+  "QQQ",
+  "SMCI",
+  "SPY",
+  "TEM",
+  "UBER",
+  "USAR",
+  "VST",
+  "ZS"
+ ],
+ "retrieved_utc": "2027-01-01T14:22:14Z",
+ "run_date": "2027-01-01",
+ "schema": "closes_refresh_receipt/v1",
+ "scope": "guarded-all-cached",
+ "symbols": {
+  "AMAT": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/AMAT.parquet",
+   "stored_file_sha256": "ce30aebfc6f5bbeff91ab7d73a8dacd860fd880801b959fc7a05ae9c604ed096"
+  },
+  "AMD": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/AMD.parquet",
+   "stored_file_sha256": "0843fc07a8dc52ff73cceb268ecb0ba2cf28f8d86238ba02e169b22c6d230d80"
+  },
+  "AMZN": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/AMZN.parquet",
+   "stored_file_sha256": "7778a2ef55ca37eee03fdf77ed3d8f6e3f93eb42acfbeeeaf8be81b24a1f7613"
+  },
+  "AVGO": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/AVGO.parquet",
+   "stored_file_sha256": "5db4e97eda174229b9bd4e1bc72aa0d49ce6df41811c1feb48d3644e1263ec3b"
+  },
+  "BE": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/BE.parquet",
+   "stored_file_sha256": "2cafe4ebba2543fa8bb5f174256b29806c55ae7f3972b70f75f3631f1cecd46f"
+  },
+  "CEG": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/CEG.parquet",
+   "stored_file_sha256": "4db117c01f020f456b38b9ea869d4f6ea430b4f5a0901eb794075197c321c5a9"
+  },
+  "CLSK": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/CLSK.parquet",
+   "stored_file_sha256": "35c0d65acf342627acc87d9c13c4bb8ba20ba41c42b55721cf5f121ac4806dd0"
+  },
+  "CRWD": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/CRWD.parquet",
+   "stored_file_sha256": "699d9f70f4d8ca8b4788032f8da11a9806b9ccf2257939a378ac3b232d65144a"
+  },
+  "CRWV": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/CRWV.parquet",
+   "stored_file_sha256": "802c5cc7786eddc46eeef4d9f4900d689a357920168d31dcd476afca9e5165dc"
+  },
+  "ET": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/ET.parquet",
+   "stored_file_sha256": "5be2f67ec0786c5bb121bf8f97c727de03c254b65701a8f8483149f11b931f0f"
+  },
+  "HIMS": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/HIMS.parquet",
+   "stored_file_sha256": "482d1777e5732547524020c6d268b2647a0f371184eeabc626b629855e1be113"
+  },
+  "IREN": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/IREN.parquet",
+   "stored_file_sha256": "b17856d6dfcdc655a3ee88f1c351a35c109686c564f8b913b368426f6df8ce47"
+  },
+  "MSFT": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/MSFT.parquet",
+   "stored_file_sha256": "cf68b654340a18582d09729252b83539a202a46bab434315b38f87fe26647019"
+  },
+  "NBIS": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/NBIS.parquet",
+   "stored_file_sha256": "5f9b57cf153f7acb231c638ff5a0fbaf45f7e9fc0d4b02a9a42a1dfbccc6ba0a"
+  },
+  "NOW": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/NOW.parquet",
+   "stored_file_sha256": "e98b5599099fea18576830217f1460670d34cfbd9f13e2582a44e6025413ca96"
+  },
+  "NVDA": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/NVDA.parquet",
+   "stored_file_sha256": "2190fb246afd1f0d3d891911615380b18743322c638c92516b29e29ca97216ca"
+  },
+  "PLTR": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/PLTR.parquet",
+   "stored_file_sha256": "f53fe7e1fa82a80a712949250e43b70b1e6501a6b33d9c3ff1559155772cf6f7"
+  },
+  "QQQ": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/QQQ.parquet",
+   "stored_file_sha256": "ca0f9fc27c6dfdf9703e75abfae451229836c8dde113b486dc32b3827ddcb16f"
+  },
+  "SMCI": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/SMCI.parquet",
+   "stored_file_sha256": "f029cc72f3fd6773da844fb911b11e0a7c36bcb90b33e55a2b5ff5a096deedd0"
+  },
+  "SPY": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/SPY.parquet",
+   "stored_file_sha256": "4a906e5c6f02cd466e68fc54122b4619f279b21f638547217097a3e16cf63dce"
+  },
+  "TEM": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/TEM.parquet",
+   "stored_file_sha256": "93b909576cee95115c7c2fd4fb18c1799a4d97345d5386e651c6fe537e1bf0ea"
+  },
+  "UBER": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/UBER.parquet",
+   "stored_file_sha256": "546293d50a9bc401029157bd180024c488a042137b72ca51f590a398d6774341"
+  },
+  "USAR": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/USAR.parquet",
+   "stored_file_sha256": "d2ff2a6184f377791e003e8a2945efdefa4f9346d5527682c2ffff7aa112bb4c"
+  },
+  "VST": {
+   "max_session": "2026-12-31",
+   "outcome": "refreshed",
+   "stored_file": ".cache/underlying/VST.parquet",
+   "stored_file_sha256": "0916007ad388e3f29dc378b4900797b790ab4b1cd59348c6da9dcd5e91009ec3"
+  },
+  "ZS": {
+   "error": "TimeoutError: The read operation timed out",
+   "max_session": "2026-12-30",
+   "outcome": "failed",
+   "stage": "fetch",
+   "stored_file": ".cache/underlying/ZS.parquet",
+   "stored_file_sha256": "baa200ae2f78a2a26104cd15276b0cd77b508a4c590328adfd166412ae5c5427"
+  }
+ }
+}

@@ -20554,3 +20554,4 @@
 2026-12-31T14:09:29.218063+00:00	DATA_PULL_OHLCV 2026-12-31: Yahoo OHLCV refresh CEG rows=1242 path=.cache/underlying_ohlcv/CEG.parquet
 2026-12-31T14:09:29.700472+00:00	DATA_PULL_OHLCV 2026-12-31: Yahoo OHLCV refresh MSFT rows=2512 path=.cache/underlying_ohlcv/MSFT.parquet
 2026-12-31T14:09:30.150604+00:00	DATA_PULL_OHLCV 2026-12-31: Yahoo OHLCV refresh AMZN rows=2512 path=.cache/underlying_ohlcv/AMZN.parquet
+2027-01-01T14:22:14.564204+00:00	DATA_PULL 2027-01-01: Yahoo closes guarded refresh for cached symbols; guard: 24 ok, 0 restored, 0 restore failures, 1 fetch errors. receipt=reports/closes_receipts/2027-01-01/guarded-all-cached.json
